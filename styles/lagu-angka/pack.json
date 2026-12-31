@@ -1,0 +1,12 @@
+{
+  "index": 2,
+  "slug": "lagu-angka",
+  "title": "Lagu Angka",
+  "icon": "number",
+  "desc": "Lagu hitung 1-20 dengan benda besar muncul satu per satu",
+  "family": "Lagu & Musik",
+  "format": "16:9",
+  "duration": "2-4 menit",
+  "made_for_kids": true,
+  "proof": "proof.png"
+}

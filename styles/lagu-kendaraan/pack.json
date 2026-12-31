@@ -1,0 +1,12 @@
+{
+  "index": 4,
+  "slug": "lagu-kendaraan",
+  "title": "Lagu Kendaraan",
+  "icon": "car",
+  "desc": "Lagu truk, kereta, bus, dan kapal dengan bunyi kendaraan yang jelas",
+  "family": "Lagu & Musik",
+  "format": "16:9",
+  "duration": "2-4 menit",
+  "made_for_kids": true,
+  "proof": "proof.png"
+}

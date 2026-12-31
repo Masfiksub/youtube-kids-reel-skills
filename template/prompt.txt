@@ -1,0 +1,1 @@
+Lihat prompt.txt di pack terpilih; isi kurung siku, jangan hapus aturan gerakan/pakaian/dialog.

@@ -1,0 +1,12 @@
+{
+  "index": 36,
+  "slug": "bermain-lompat-angka",
+  "title": "Lompat Angka",
+  "icon": "number",
+  "desc": "Melompat di batu angka sambil berhitung keras-keras",
+  "family": "Bermain & Gerak",
+  "format": "16:9",
+  "duration": "2-4 menit",
+  "made_for_kids": true,
+  "proof": "proof.png"
+}

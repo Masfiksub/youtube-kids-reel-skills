@@ -1,0 +1,13 @@
+Buat klip animasi 3D anak gaya "Petualangan Laut" (Perahu kecil, ombak, dan hewan laut yang butuh bantuan), durasi 10 detik, format 16:9.
+
+Karakter utama: rubah oranye betina, gaun pink muda kerah putih, pita pink. Karakter kedua: rubah cokelat jantan, kemeja biru, celana pendek oranye, topi biru. Keduanya selalu berpakaian lengkap dan konsisten.
+Tempat: [tempat terang sesuai adegan, siang hari].
+Aksi: [aksi utama yang terlihat jelas].
+Dialog di dalam adegan, bukan narator:
+Karakter 1: "[dialog pendek]"
+Karakter 2: "[dialog pendek]"
+
+Gerakan wajib asli: tangan, kaki, kepala, ekspresi, dan mulut benar-benar bergerak mengikuti dialog (artikulasi). Bukan potongan gambar, bukan parallax, bukan zoom/pan saja, bukan pose berganti diam.
+Tidak ada karakter tambahan, wajah di benda, benda melayang tanpa dipegang, air acak, atau pantulan cermin di tanah kering; pantulan hanya di air/permukaan basah sesuai naskah.
+Render keywords: Procedural Noise, Normal Mapping, Roughness Map, Displacement, Refraction, Soft Shadows, Water Caustics, Subsurface Scattering, Planar Reflection, Volumetric Fog, Emissive Bloom, ACES Tone Mapping, procedural noise, subtle color variation on every roof tile; single softbox key light from one side, visible soft shadows; bump mapped stone with rough surface detail; scattered grass clumps, random size and rotation; roughness variation, polished spots next to dull smudges; clear shallow water with refraction, stones visible below; practical lights, warm bulbs lighting the scene at dusk; volumetric steam lit from behind; miniature look, shallow depth of field; soft bloom, teal shadows, amber highlights
+Catatan: keywords adalah arahan prompt, bukan jaminan generator menerapkan tiap teknik render.
