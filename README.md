@@ -2,7 +2,7 @@
 
 **66 pack gaya video YouTube anak untuk AI agent. Satu pola produksi yang sama, 66 gaya, supaya kelihatan tiap gaya benar-benar mengerjakan apa.**
 
-Setiap pack berisi proof frame hasil render kode, storyboard enam adegan, prompt klip 3D, dan `SKILL.md` yang bisa dibaca agent. Gratis, lisensi MIT, runtime Python + Pillow + ffmpeg.
+Setiap pack berisi proof frame 3D asli dari video anak yang sudah diproduksi, storyboard enam adegan, prompt klip 3D, dan `SKILL.md` yang bisa dibaca agent. Gratis, lisensi MIT, runtime Python + Pillow + ffmpeg.
 
 ![Proof grid 66 gaya](showcase/proof-grid.jpg)
 
@@ -62,7 +62,7 @@ Wajib 3D asli dengan gerakan artikulasi; karakter berpakaian lengkap dan konsist
 
 ## Seberapa jujur repo ini?
 
-- Proof frame dan 9 showcase MP4 digambar kode di repo ini (Pillow + ffmpeg), bukan mockup, bukan footage pinjaman, bukan hasil generator 3D.
+- Proof frame adalah frame 3D asli yang diambil dari video anak yang sudah diproduksi, bukan gambar 2D dan bukan mockup. Sembilan showcase MP4 masih animasi programatis dari kode repo ini (Pillow + ffmpeg).
 - Showcase memakai maskot gambar-kode berlengan/kaki berartikulasi sederhana dan musik sintetis; tidak ada dialog suara. Video final tetap wajib animasi 3D asli.
 - Skill ini cara kerja, bukan jaminan views/subscriber/monetisasi. Angka di dokumen adalah ilustrasi format.
 
