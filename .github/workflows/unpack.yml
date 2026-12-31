@@ -12,6 +12,7 @@ jobs:
         run: |
           unzip -o youtube-kids-reel-skills-full.zip
           cp -a youtube-kids-reel-skills-full/. .
+          rm -rf .github
           rm -rf youtube-kids-reel-skills-full youtube-kids-reel-skills-full.zip
       - name: Commit
         run: |
